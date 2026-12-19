@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — VT Edit</title>
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #141414;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #a3a3a3;
+      --accent: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-toggle button {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .intro {
+      margin-bottom: 28px;
+      color: #d4d4d4;
+    }
+
+    section {
+      margin-bottom: 24px;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #d4d4d4;
+      font-size: 0.96rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 520px) {
+      .card {
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">ViamTen · VT Edit</div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- VERSIÓN EN ESPAÑOL -->
+      <article id="content-es">
+        <h1>Política de Privacidad — VT Edit</h1>
+        <p class="updated">Última actualización: Diciembre de 2026</p>
+        <p class="intro">
+          En ViamTen respetamos tu privacidad. VT Edit ha sido diseñada para funcionar de forma 100% local en tu dispositivo.
+        </p>
+
+        <section>
+          <h2>1. Datos que recopilamos</h2>
+          <p>
+            VT Edit no recopila, almacena ni transmite datos personales, fotografías ni historial de edición a servidores propios ni de terceros. No requerimos registro ni creación de cuentas, y la aplicación no contiene anuncios ni rastreadores publicitarios.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Procesamiento local de imágenes</h2>
+          <p>
+            Todas las ediciones, presets, capas y exportaciones se procesan exclusivamente en tu dispositivo, sin necesidad de conexión a internet. El borrador temporal automático (24 horas) se guarda únicamente en el almacenamiento local de tu dispositivo. Además, al exportar una imagen, VT Edit elimina los metadatos ocultos (como ubicación GPS, fecha y datos de cámara).
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Permisos del dispositivo</h2>
+          <p>
+            La aplicación solicita acceso únicamente a los archivos o galería que tú selecciones para abrir y guardar tus fotos, y a la cámara únicamente si decides escanear una tarjeta QR de presets.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Compras integradas (VT Edit Pro)</h2>
+          <p>
+            El desbloqueo de VT Edit Pro es un pago único procesado de forma segura por Google Play. ViamTen no tiene acceso a los datos de tu tarjeta, cuenta bancaria ni información de facturación.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Contacto</h2>
+          <p>
+            Si tienes preguntas sobre esta Política de Privacidad, puedes escribirnos a:
+            <a href="mailto:viamten.vt@gmail.com">viamten.vt@gmail.com</a>
+          </p>
+        </section>
+      </article>
+
+      <!-- ENGLISH VERSION -->
+      <article id="content-en" class="hidden">
+        <h1>Privacy Policy — VT Edit</h1>
+        <p class="updated">Last updated: December 2026</p>
+        <p class="intro">
+          At ViamTen, we respect your privacy. VT Edit is designed to work 100% locally on your device.
+        </p>
+
+        <section>
+          <h2>1. Data Collection</h2>
+          <p>
+            VT Edit does not collect, store, or transmit personal data, photos, or editing history to our servers or any third party. No account or sign-up is required, and the app contains no ads or advertising trackers.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Local Image Processing</h2>
+          <p>
+            All edits, presets, layers, and exports happen exclusively on your device, completely offline. The temporary 24-hour auto-draft is stored only in your device's local storage. When exporting, VT Edit automatically removes hidden metadata (such as GPS location, date, and camera details).
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Device Permissions</h2>
+          <p>
+            The app only accesses the photos or files you explicitly select to edit and save, and uses the camera solely if you choose to scan a preset QR card.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. In-App Purchases (VT Edit Pro)</h2>
+          <p>
+            The VT Edit Pro unlock is a one-time purchase securely processed by Google Play. ViamTen never accesses your payment card, bank account, or billing information.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Contact</h2>
+          <p>
+            If you have any questions about this Privacy Policy, please contact us at:
+            <a href="mailto:viamten.vt@gmail.com">viamten.vt@gmail.com</a>
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      © 2026 ViamTen. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEs = lang === 'es';
+      document.documentElement.lang = lang;
+      document.title = isEs ? 'Política de Privacidad — VT Edit' : 'Privacy Policy — VT Edit';
+      document.getElementById('content-es').classList.toggle('hidden', !isEs);
+      document.getElementById('content-en').classList.toggle('hidden', isEs);
+      document.getElementById('btn-es').classList.toggle('active', isEs);
+      document.getElementById('btn-en').classList.toggle('active', !isEs);
+    }
+
+    // Detecta idioma del navegador automáticamente
+    const userLang = (navigator.language || 'es').toLowerCase();
+    if (!userLang.startsWith('es')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
